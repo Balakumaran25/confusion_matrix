@@ -1,1 +1,2 @@
 # confusion_matrix
+Confusion Matrix is a performance measurement tool used in Machine Learning to evaluate the accuracy of a classification model. It compares the actual values with the predicted values. It helps to identify how many predictions are correct and incorrect. A confusion matrix contains four important values: True Positive, True Negative, False Positive, and False Negative. It is commonly used in classification problems such as disease prediction, spam detection, and student performance prediction.
